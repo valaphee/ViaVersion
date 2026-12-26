@@ -63,7 +63,7 @@ public final class EntityPacketRewriter1_18 extends EntityRewriter<ClientboundPa
                 handler(worldDataTrackerHandler(1));
                 handler(biomeSizeTracker());
                 handler(wrapper -> {
-                    final CompoundTag registry = wrapper.get(Types.NAMED_COMPOUND_TAG, 0).copy();
+                    final CompoundTag registry = wrapper.get(Types.NAMED_COMPOUND_TAG, 0);
                     final ListTag<CompoundTag> entries = TagUtil.getRegistryEntries(registry, "worldgen/biome");
                     if (entries == null) {
                         return;
