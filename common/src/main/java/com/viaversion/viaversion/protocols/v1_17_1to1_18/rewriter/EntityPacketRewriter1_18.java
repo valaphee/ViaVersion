@@ -82,8 +82,6 @@ public final class EntityPacketRewriter1_18 extends EntityRewriter<ClientboundPa
 
                         element.putFloat("temperature", Math.max(0.15F, temperature * 0.75F + 0.0175F));
                     }
-
-                    wrapper.set(Types.NAMED_COMPOUND_TAG, 0, registry);
                 });
             }
         });
